@@ -1,0 +1,15 @@
+{
+    "collections": [
+        {
+            "name": "core",
+            "path": "C:/odin/core"
+        },
+        {
+            "name": "vendor",
+            "path": "C:/odin/vendor"
+        }
+    ],
+    "enable_hover": true,
+    "enable_autocompletion": true,
+    "enable_semantic_tokens": true
+}
